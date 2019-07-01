@@ -1,5 +1,6 @@
 # KQMATH
-Welcome to the official documentation for the [KQMATH](https://github.com/KQMATH) organization.
+Welcome to the official documentation for the [KQMATH](https://github.com/KQMATH) organization.  
+Also, see description on [Confluence](http://confluence.uials.no:8090/display/KQMATHPUB/Klasseromsquiz+i+Matematikk) [Norwegian].
 
 ## Who are we?
 We are the Moodle Team at the [Norwegian University of Science and Technology](https://www.ntnu.no) (NTNU), [Department of ICT and Natural Sciences](https://www.ntnu.edu/iir/department-of-ict-and-natural-sciences).
