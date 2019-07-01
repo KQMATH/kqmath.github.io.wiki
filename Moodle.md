@@ -3,3 +3,5 @@ Moodle is a free and open-source [learning management system](https://en.wikiped
 
 ## Documentation
 * [Learning Tools Interoperability](Learning-Tools-Interoperability) (LTI).
+  1. [Moodle as an LTI Tool provider](Learning-Tools-Interoperability#moodle-as-an-lti-tool-provider).
+  2. [Moodle as an LTI Tool consumer](Learning-Tools-Interoperability#moodle-as-an-lti-tool-consumer).
