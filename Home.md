@@ -1,4 +1,24 @@
 # KQMATH
 Welcome to the official documentation for the [KQMATH](https://github.com/KQMATH) organization.
 
+## Who are we?
+We are the Moodle Team at the [Norwegian University of Science and Technology (NTNU)](https://www.ntnu.no), [Department of ICT and Natural Sciences](https://www.ntnu.edu/iir/department-of-ict-and-natural-sciences).
+
+## Projects
+### Moodle plugins
+We have developed a number of Moodle plugins:
+* [CAPQuiz activity module](https://moodle.org/plugins/mod_capquiz), view [source](https://github.com/KQMATH/moodle-mod_capquiz).
+* [ShortMath question type](https://moodle.org/plugins/qtype_shortmath), view [source](https://github.com/KQMATH/moodle-qtype_shortmath).
+* [JazzQuiz activity module](https://moodle.org/plugins/mod_jazzquiz), view [source](https://github.com/KQMATH/moodle-mod_jazzquiz).
+
+We also contribute to other Moodle plugins:
+* [STACK question type](https://moodle.org/plugins/qtype_stack), view [source](https://github.com/KQMATH/moodle-qtype_stack).
+
+### Libraries
+We are the developers of the following libraries:
+* [TeX2Max](https://www.npmjs.com/package/tex2max), view [source](https://github.com/KQMATH/tex2max).
+* [Visual math input](https://github.com/KQMATH/visual-math-input), view [source](https://github.com/KQMATH/visual-math-input).
+
+## Documentation
+* [Moodle]()
 * [Learning Tools Interoperability](Learning-Tools-Interoperability)
