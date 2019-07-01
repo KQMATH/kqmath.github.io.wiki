@@ -2,7 +2,7 @@
 Welcome to the official documentation for the [KQMATH](https://github.com/KQMATH) organization.
 
 ## Who are we?
-We are the Moodle Team at the [Norwegian University of Science and Technology (NTNU)](https://www.ntnu.no), [Department of ICT and Natural Sciences](https://www.ntnu.edu/iir/department-of-ict-and-natural-sciences).
+We are the Moodle Team at the [Norwegian University of Science and Technology] (NTNU)(https://www.ntnu.no), [Department of ICT and Natural Sciences](https://www.ntnu.edu/iir/department-of-ict-and-natural-sciences).
 
 ## Projects
 ### Moodle plugins
