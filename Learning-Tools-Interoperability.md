@@ -65,7 +65,7 @@ If user synchronisation is set to yes, enrolled users in the remote system are s
 1. Visit a course.
 2. Add a LTI activity.
    1. Use the URL and secret from the LTI provider site
-   2. Enter any consumer key you want. This will serve as a "session reference". If you provide the same consumer key in another LTI activity, you will maintain your progress/session (reuses the same user).
+   2. Enter any consumer key you want. This can be thought of as a username used to authenticate access to the tool. It can be used by the tool provider to uniquely identify the Moodle site from which the users launch into the tool. If you provide the same consumer key in another LTI activity, you will maintain your progress/session in the external resource (reuses the same user).
 3. If you would like to not show blocks for teachers, you can pass the custom parameter "`force_embed = 1`". This may limit the functionality available to teachers and admins. To get blocks back, simply remove the parameter.
 4. Log in as a student.
 5. Visit the course and click on the LTI activity.
