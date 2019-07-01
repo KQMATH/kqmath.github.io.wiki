@@ -20,5 +20,5 @@ We are the developers of the following libraries:
 * [Visual math input](https://github.com/KQMATH/visual-math-input), view [source](https://github.com/KQMATH/visual-math-input).
 
 ## Documentation
-* [Moodle](Moodle)
-* [Learning Tools Interoperability](Learning-Tools-Interoperability)
+* [User documentation](user-documentation)
+* [Developer documentation](developer-documentation)
