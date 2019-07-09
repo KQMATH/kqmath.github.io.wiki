@@ -22,4 +22,5 @@ We are the developers of the following libraries:
 
 ## Documentation
 * [User documentation](user-documentation)
+* [Administrator documentation](administrator-documentation)
 * [Developer documentation](developer-documentation)
