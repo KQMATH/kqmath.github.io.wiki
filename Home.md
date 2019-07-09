@@ -21,6 +21,6 @@ We are the developers of the following libraries:
 * [Visual math input](https://github.com/KQMATH/visual-math-input), view [source](https://github.com/KQMATH/visual-math-input).
 
 ## Documentation
-* [User documentation](user-documentation)
-* [Administrator documentation](administrator-documentation)
-* [Developer documentation](developer-documentation)
+* [User documentation](User-documentation)
+* [Administrator documentation](Administrator-documentation)
+* [Developer documentation](Developer-documentation)
