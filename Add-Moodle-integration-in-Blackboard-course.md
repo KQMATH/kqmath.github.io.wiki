@@ -1,4 +1,4 @@
-# [WIP] Moodle integration in Blackboard
+# [WIP] Add Moodle integration in Blackboard
 Blackboard has the capability of integrating a Moodle course or activity with the help of LTI. [Learning Tools Interoperability](https://www.imsglobal.org/activity/learning-tools-interoperability) (LTI) is a standard created by the [IMS Global Learning Consortium](https://www.imsglobal.org) that links content and resources to learning platforms.
 
 ## 1. Share access to a course or activity in Moodle
