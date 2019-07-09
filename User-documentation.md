@@ -1,3 +1,3 @@
 # User documentation
 
-* [Moodle integration in Blackboard](Moodle-integration-in-Blackboard)
+* [Add Moodle integration in Blackboard course](Add-Moodle-integration-in-Blackboard-course)
