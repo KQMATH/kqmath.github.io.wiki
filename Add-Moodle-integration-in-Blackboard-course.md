@@ -29,13 +29,13 @@ When you have shared access to a course or an activity, you need to link to this
 
 IMG HERE
 
-3. Enter a **Name** for the resource. In the **URL** field, fill inn the URL obtained in step 1.?.
+3. Enter a **Name** for the resource. In the **URL** field, fill inn the URL obtained in step [1.6](Add-Moodle-integration-in-Blackboard-course#1-share-access-to-a-course-or-activity-in-moodle).
 4. You then need to check the **This link is to a Tool Provider** checkbox.
 
 If the URL in step 2.3 is valid, you will be presented a number of new fields.
 
 5. In the **Key** field, enter any key you want. This can be thought of as a username used to authenticate access to the Moodle LTI Tool. If you provide the same key in another Web Link / LTI Tool, you will maintain progress/session in the external resource (reuses the user(s)).
-6. Enter the **Secret** obtained in step 1.?.
+6. Enter the **Secret** obtained in step [1.6](Add-Moodle-integration-in-Blackboard-course#1-share-access-to-a-course-or-activity-in-moodle).
 7. If you would like to not show blocks for teachers, you can enter `force_embed = 1` into the **Custom Parameters** field. This may limit the functionality available to teachers and admins. To get blocks back, simply remove the parameter.
 8. If you want to synchronize the grade obtained in the external course/activity, select **Yes** on **Enable Evaluation**.
    1. Enter the desired number of possible points in the **Points Possible** field.
