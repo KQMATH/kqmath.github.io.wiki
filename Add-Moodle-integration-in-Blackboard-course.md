@@ -13,7 +13,7 @@ IMG HERE
 
 You will now be presented with a lot of options. However, you only need to configure a few of them.
 
-4. In the `Tool to be published` dropdown, you can select which resource publish/share. If you want to share the whole course, select `Course`. If you only want to share one particular activity, select it from the dropdown.
+4. In the `Tool to be published` dropdown, you can select which resource to publish/share. If you want to share the whole course, select `Course`. If you only want to share one particular activity, select it from the dropdown.
 5. You can leave the other fields to default values and click the `Add method` button at the bottom of the form.
 
 You will now see the published tool, along with some `URLs` and a `Secret`.
