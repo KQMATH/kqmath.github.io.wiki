@@ -18,7 +18,7 @@ Normally, you (the teacher) are mainly interested in whether a student has passe
 
 ![Grading tab](images/grading_tab.png)
 
-3. Next to `Time for final grading`, fill in the wanted due date. Now, students (determined by the number of stars ⭐️) are only graded within the time-window specified by the `Time for final grading` setting.
+3. Next to `Time for final grading`, fill in the wanted due date. Now, students (determined by the number of stars ⭐️) are only graded within the time-window specified by the `Time for final grading` setting. For more details on the grading in CAPQuiz, see [Grading](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Grading).
 
 ![Time for final grading](images/time_for_final_grading.png)
 
