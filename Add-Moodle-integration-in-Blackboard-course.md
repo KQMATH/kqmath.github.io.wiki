@@ -27,12 +27,17 @@ When you have shared access to a course or an activity, you need to link to this
 1. First you need to go to a course within Blackboard. Enter a [content area](https://innsida.ntnu.no/wiki/-/wiki/English/Blackboard+-+Content+areas+and+menus+for+adding+content), for example **learning materials**.
 2. Click on the **Build Content** button, and select **Web Link**.
 
-IMG HERE
+![Add web link](images/build_content_web_link.png)
 
 3. Enter a **Name** for the resource. In the **URL** field, fill inn the URL obtained in step [1.6](Add-Moodle-integration-in-Blackboard-course#1-share-access-to-a-course-or-activity-in-moodle).
+
+![Web link information](images/web_link_information.png)
+
 4. You then need to check the **This link is to a Tool Provider** checkbox.
 
 If the URL in step [2.3](Add-Moodle-integration-in-Blackboard-course#2-integrate-a-moodle-course-or-activity-with-blackboard) is valid, you will be presented with a number of new fields.
+
+![Tool provider configuration](images/web_link_tool_provider_configuration.png)
 
 5. In the **Key** field, enter any key you want. This can be thought of as a username used to authenticate access to the Moodle LTI Tool. If you provide the same key in another Web Link / LTI Tool, you will maintain progress/session in the external resource (reuses the user(s)).
 6. Enter the **Secret** obtained in step [1.6](Add-Moodle-integration-in-Blackboard-course#1-share-access-to-a-course-or-activity-in-moodle).
