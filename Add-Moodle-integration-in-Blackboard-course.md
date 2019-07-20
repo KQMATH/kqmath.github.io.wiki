@@ -5,7 +5,7 @@ Blackboard has the capability of integrating a Moodle course or activity with th
 1. First you need to go to a course within Moodle.
 2. Click on the `Actions menu` (the gear icon) in the upper right corner. Select the `Published as LTI tools`.
 
-IMG HERE
+![actions_menu_published_as_LTI_tools](images/actions_menu_published_as_LTI_tools.png)
 
 3. Click the 'Add method' button.
 
