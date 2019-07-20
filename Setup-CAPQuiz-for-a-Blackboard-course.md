@@ -25,5 +25,8 @@ Normally, you (the teacher) are mainly interested in whether a student has passe
 If you want to give a student that has exceeded the deadline a passing grade you have to:
 1. Access the teacher interface in the CAPQuiz activity.
 2. Go to the `Class list` page and locate the student. Check hes current status, and determine if you want to approve him/her.
+
+![Class list tab](images/class_list_tab.png)
+
 3. If you decide that you will give the student a passing grade, go back to Blackboard.
 4. Go to the `Full Grade Center` and give the student a passing grade. For further details on the grade center, see [Blackboard - Overview of the grade center](https://innsida.ntnu.no/wiki/-/wiki/English/Blackboard+-+Overview+of+the+grade+center).
