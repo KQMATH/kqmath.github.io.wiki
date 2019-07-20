@@ -8,9 +8,9 @@ We are the Moodle Team at the [Norwegian University of Science and Technology](h
 ## Projects
 ### Moodle plugins
 We have developed a number of Moodle plugins:
-* [CAPQuiz activity module](https://moodle.org/plugins/mod_capquiz), view [source](https://github.com/KQMATH/moodle-mod_capquiz).
-* [ShortMath question type](https://moodle.org/plugins/qtype_shortmath), view [source](https://github.com/KQMATH/moodle-qtype_shortmath).
-* [JazzQuiz activity module](https://moodle.org/plugins/mod_jazzquiz), view [source](https://github.com/KQMATH/moodle-mod_jazzquiz).
+* [CAPQuiz activity module](https://moodle.org/plugins/mod_capquiz), view [source](https://github.com/KQMATH/moodle-mod_capquiz) or [wiki](https://github.com/KQMATH/moodle-mod_capquiz/wiki).
+* [ShortMath question type](https://moodle.org/plugins/qtype_shortmath), view [source](https://github.com/KQMATH/moodle-qtype_shortmath) or [wiki](https://github.com/KQMATH/moodle-qtype_shortmath/wiki).
+* [JazzQuiz activity module](https://moodle.org/plugins/mod_jazzquiz), view [source](https://github.com/KQMATH/moodle-mod_jazzquiz) or [wiki](https://github.com/KQMATH/moodle-mod_jazzquiz/wiki).
 
 We also contribute to other Moodle plugins:
 * [STACK question type](https://moodle.org/plugins/qtype_stack), view [source](https://github.com/KQMATH/moodle-qtype_stack).
@@ -18,7 +18,7 @@ We also contribute to other Moodle plugins:
 ### Libraries
 We are the developers of the following libraries:
 * [TeX2Max](https://www.npmjs.com/package/tex2max), view [source](https://github.com/KQMATH/tex2max).
-* [Visual math input](https://github.com/KQMATH/visual-math-input), view [source](https://github.com/KQMATH/visual-math-input).
+* [Visual math input](https://github.com/KQMATH/visual-math-input), view [source](https://github.com/KQMATH/visual-math-input) or [wiki](https://github.com/KQMATH/visual-math-input/wiki).
 
 ## Documentation
 * [User documentation](User-documentation)
