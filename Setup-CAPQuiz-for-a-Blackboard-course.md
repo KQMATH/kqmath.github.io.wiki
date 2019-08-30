@@ -12,7 +12,7 @@ Because CAPQuiz is a Moodle plugin, we have to make use of LTI in order to use C
 CAPQuiz provides some functionalities witch might be a bit hard to understand and setup correctly with the integration to Blackboard. This is particularly tied to time limits and grading synchronization.
 
 ## Time limits and grading
-Normally, you (the teacher) are mainly interested in whether a student has passed the activity within an eventual deadline. If you want a deadline, this should **only** be set in the CAPQuiz activity within Moodle. This is done by:
+Normally, you (the teacher) are mainly interested in whether a student has passed the activity within an eventual deadline. If you want a deadline, this should **mainly** be set in the CAPQuiz activity within Moodle. This is done by:
 1. Go to the teacher interface in the CAPQuiz activity.
 2. Click on the `Grading` tab.
 
